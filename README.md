@@ -1,41 +1,35 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="A dark koi pond. Eugene Ryan Dube, ryxvoid: offensive security, web applications and Active Directory.">
+<img src="./assets/pond.svg" width="100%" alt="A pixel-art koi pond at night. Eugene Ryan Dube, ryxvoid: offensive security, web applications and Active Directory.">
 
 <br>
 
-[![site](https://img.shields.io/badge/ryxvoid.xyz-08101c?style=flat-square&logo=hashnode&logoColor=9fd3c7)](https://ryxvoid.xyz)
-[![linkedin](https://img.shields.io/badge/linkedin-08101c?style=flat-square)](https://linkedin.com/in/ryxvoid)
-[![hack the box](https://img.shields.io/badge/hack_the_box-08101c?style=flat-square&logo=hackthebox&logoColor=9fef00)](https://profile.hackthebox.com/profile/019dff9b-353d-71f9-afc4-ccdd2c9bb57d)
-[![email](https://img.shields.io/badge/ryanmuzi13@gmail.com-08101c?style=flat-square&logo=gmail&logoColor=e2492b)](mailto:ryanmuzi13@gmail.com)
+[![site](https://img.shields.io/badge/ryxvoid.xyz-0e0b16?style=for-the-badge&logo=gnubash&logoColor=b48cff)](https://ryxvoid.xyz)
+[![linkedin](https://img.shields.io/badge/linkedin-0e0b16?style=for-the-badge&logoColor=b48cff)](https://linkedin.com/in/ryxvoid)
+[![hack the box](https://img.shields.io/badge/hack_the_box-0e0b16?style=for-the-badge&logo=hackthebox&logoColor=b48cff)](https://profile.hackthebox.com/profile/019dff9b-353d-71f9-afc4-ccdd2c9bb57d)
+[![email](https://img.shields.io/badge/ryan@ryxvoid.xyz-0e0b16?style=for-the-badge&logo=protonmail&logoColor=b48cff)](mailto:ryan@ryxvoid.xyz)
 
 </div>
 
-<br>
+## `01` · state
 
-### 01 · surface
+I learn systems by attacking them. Everything below is work I have done or am doing, with no aspirational skill lists. Most of my time goes into web application security and Active Directory, practised on retired HTB machines and in my own lab.
 
-I learn systems by attacking them. Everything below is work I have done or am doing, with no aspirational skill lists.
+<img src="./assets/status.svg" width="100%" alt="Status: final-year BSc Computer Science at Wits; eJPT, ICCA, ISC2 CC; CPTS path active; building rvr.">
 
-Most of my time goes into web application security and Active Directory: the parts of a network that look still on the surface.
+## `02` · attack path
 
-<img src="./assets/divider.svg" width="100%" alt="">
+<img src="./assets/attack-path.svg" width="100%" alt="Attack path: enumeration, exploitation, credentials and Active Directory practised; domain admin in progress via CPTS.">
 
-### 02 · descent
+## `03` · rvr
 
-<img src="./assets/descent.svg" width="100%" alt="The descent: enumeration, exploitation, credentials and Active Directory practised on retired HTB machines and a home lab; domain admin in progress through the CPTS path.">
+> **[rvr](https://github.com/Ryx13/rvr)**: a recon framework that doesn't run every tool against every target.
 
-<img src="./assets/divider.svg" width="100%" alt="">
+I built it because recon was the part I kept repeating by hand. It sweeps first, then fires only the modules the target justifies. SMB tooling only runs if 445 is open, Kerberos attacks only if 88 is. It correlates what it finds against public exploits and CVEs and writes the engagement report. Building the report writer taught me more about how findings land with a client than the scanning did.
 
-### 03 · rvr
+<img src="./assets/rvr-demo.svg" width="100%" alt="rvr scanning an HTB machine: network sweep, conditional enumeration, critical findings, report.pdf written.">
 
-<img src="./assets/rvr.svg" width="100%" alt="rvr flow: sweep, decide, enumerate, correlate, report.">
-
-I built **[rvr](https://github.com/Ryx13/rvr)** because recon was the part I kept repeating by hand. It sweeps first, runs only the modules the target justifies, correlates what it finds against public exploits and CVEs, and writes the engagement report. Building the report writer taught me more about how findings land with a client than the scanning did.
-
-<img src="./assets/divider.svg" width="100%" alt="">
-
-### 04 · depth chart
+## `04` · capability, honestly
 
 | area | where I actually am |
 | --- | --- |
@@ -46,27 +40,12 @@ I built **[rvr](https://github.com/Ryx13/rvr)** because recon was the part I kep
 | **Cloud** | ICCA certified, least hands-on. The gap I am closing next. |
 | **Real-world work** | Vulnerability assessments on internal financial infrastructure (TKN) and an enterprise-style compromise capstone (MWR). No full production engagements yet. |
 
-### 05 · also in the water
+## `05` · stack
 
-```text
-traffic      wireshark
-reporting    rvr → nvd api → cvss → pdf
-build        python · bash · c/c++ · typescript · java · sql
-```
+<img src="./assets/stack.svg" width="100%" alt="Stack: Wireshark for traffic; rvr to NVD API to CVSS to PDF for reporting; Python, Bash, C/C++, TypeScript, Java, SQL.">
 
-### 06 · currents
+## `06` · changelog
 
-```text
-2027.04   BSc conferred (coursework complete 2026.12)
-2026.10   CPTS path, active
-2026.06   MWR CyberSec: 16-week internship, capstone compromised an
-          enterprise-style web environment
-2026.01   eJPT · ICCA
-2025.08   ISC2 CC
-2025.02   TKN Accounting: vulnerability assessments on internal financial
-          infrastructure, CVSS-rated findings, remediation guidance
-2024.04   The Cimplicity Institute: offensive security mentorship
-2024.02   BSc Computer Science, University of the Witwatersrand: began
-```
+<img src="./assets/changelog.svg" width="100%" alt="Changelog: BSc began 2024.02; Cimplicity Institute mentorship 2024.04; TKN Accounting vulnerability assessments 2025.02; ISC2 CC 2025.08; eJPT and ICCA 2026.01; MWR CyberSec internship 2026.06; CPTS path active 2026.10; BSc conferred 2027.04.">
 
-<img src="./assets/footer.svg" width="100%" alt="Still water, deep enumeration. Open to junior pentest and graduate security roles from January 2027, SOC considered. Johannesburg, hybrid or remote.">
+<img src="./assets/footer.svg" width="100%" alt="Open to junior pentest and graduate security roles from January 2027, SOC considered. Johannesburg, hybrid or remote. ryan@ryxvoid.xyz">
